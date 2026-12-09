@@ -30,7 +30,7 @@ Global Styles and UI Components
 
 footer {
     /* Change footer background color */
-    background-color: var(--bs-white);
+    background-color: var(--bs-primary);
     /* Optional: Change footer text color to white using variable */
     color: var(--bs-dark);
     /* Optional: Center footer elements */

@@ -201,7 +201,7 @@ svg {
 }
 
 .row2 {
-    --gridgap2: 0em;
+    --gridgap2: 2em;
 }
 
 .row>* {
@@ -216,6 +216,13 @@ svg {
 
 @media (min-width: 768px) {
     .row {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        gap: var(--gridgap);
+        /* place-items: center; */
+    }
+
+    .row2 {
         display: grid;
         grid-template-columns: repeat(6, 1fr);
         gap: var(--gridgap);
